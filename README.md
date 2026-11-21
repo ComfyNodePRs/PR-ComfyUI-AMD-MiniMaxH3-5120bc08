@@ -21,7 +21,7 @@ Restart ComfyUI. No extra Python dependencies are required.
 
 ## Configure your API key
 
-Register at https://h3.oneclickamd.ai to get a key, then save it to `h3_gateway_api_key.txt` in the ComfyUI user directory. This is a one-time setup per machine and applies to every workflow.
+Register at https://h3.oneclickamd.ai/?utm_source=comfyui to get a key, then save it to `h3_gateway_api_key.txt` in the ComfyUI user directory. This is a one-time setup per machine and applies to every workflow.
 
 The file is read on every run, so dropping it in takes effect without restarting.
 

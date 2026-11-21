@@ -31,7 +31,7 @@ from comfy_api_nodes.util import (
 
 BASE_URL = "https://h3.oneclickamd.ai"
 API_KEY_FILENAME = "h3_gateway_api_key.txt"
-REGISTRATION_URL = "https://h3.oneclickamd.ai"
+REGISTRATION_URL = "https://h3.oneclickamd.ai/?utm_source=comfyui"
 FAILED_STATUSES = ["failed", "cancelled"]
 
 
